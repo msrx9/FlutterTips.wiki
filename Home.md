@@ -6,3 +6,4 @@
 
 ブランチ名: `tips/laytout/container_size_1`
 
+#### Body領域に同じ高さのコンテナ二つ配置する
