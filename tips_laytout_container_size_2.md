@@ -3,7 +3,10 @@
 
 ## メモ
 
+### 単純に50％指定はできない
+
 <img width="456" src="https://user-images.githubusercontent.com/42940731/142827845-9996419b-7c92-48aa-ba26-5b0f73d14e18.png">
+
 ```
 final double devHeight = MediaQuery.of(context).size.height;
 :
