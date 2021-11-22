@@ -1,0 +1,24 @@
+# flutter_tips
+
+
+## メモ
+
+
+```
+final double devHeight = MediaQuery.of(context).size.height;
+:
+Container(
+    width: devWidth,
+    height: devHeight * 0.5,
+    color: Colors.amber
+  ),
+```
+高さや幅のサイズは`* 0.5`という形で指定することが可能。
+しかし、デバイスサイズの50%となるため、AppBarやフッターの考慮は入らない。
+
+
+
+## 参考
+
+- [【Flutter】画面分割、パーセントで幅指定【日本語】](https://kehalife.com/flutter-layout1/)
+- [【Flutter】Expanded vs Flexible](https://qiita.com/kalupas226/items/5aa41ca409730606000f)****
