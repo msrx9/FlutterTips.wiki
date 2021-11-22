@@ -21,4 +21,4 @@ Container(
 ## 参考
 
 - [【Flutter】画面分割、パーセントで幅指定【日本語】](https://kehalife.com/flutter-layout1/)
-- [【Flutter】Expanded vs Flexible](https://qiita.com/kalupas226/items/5aa41ca409730606000f)****
+- [【Flutter】Expanded vs Flexible](https://qiita.com/kalupas226/items/5aa41ca409730606000f)
