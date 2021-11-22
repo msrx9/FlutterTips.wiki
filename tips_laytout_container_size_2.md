@@ -19,6 +19,17 @@ Container(
 高さや幅のサイズは`* 0.5`という形で指定することが可能。
 しかし、デバイスサイズの50%となるため、AppBarやフッターの考慮は入らない。
 
+なので、`Expanded`ウィジェットを利用するとColumn内でみっちりとなるようにContainerを配置することができる。
+割合は`flex`にて指定。
+
+```
+        body: Column(
+          children: [
+            Expanded(child: Container(color: Colors.amber), flex: 5),
+            Expanded(child: Container(color: Colors.blue), flex: 5),
+          ],
+        ));
+```
 
 
 ## 参考
